@@ -1,0 +1,70 @@
+/* CONTENEDOR */
+.form-container {
+    display: flex;
+    justify-content: center;
+    margin: 60px 20px;
+}
+
+/* FORMULARIO */
+form {
+    background: white;
+    padding: 35px 45px;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 450px;
+}
+
+/* TÍTULO DEL FORMULARIO */
+form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* TABLA */
+table {
+    width: 100%;
+}
+
+/* CELDAS */
+td {
+    padding: 8px;
+    vertical-align: middle;
+}
+
+/* INPUTS */
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-family: inherit;
+}
+
+/* RADIO */
+input[type="radio"] {
+    width: auto;
+}
+
+/* BOTONES */
+.botones {
+    text-align: center;
+    padding-top: 15px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    width: auto;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    background-color: #d63384;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #ad2167;
+}

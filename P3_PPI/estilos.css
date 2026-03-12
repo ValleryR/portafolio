@@ -1,0 +1,54 @@
+body {
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+}
+
+/* Navegación */
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav ul li {
+  display: inline;
+  margin: 10px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: darkblue;
+  font-weight: bold;
+}
+
+/* Tabla con hoja externa */
+#datos {
+  border-collapse: collapse;
+  width: 80%;
+  text-align: center;
+  margin: 0 auto;
+}
+
+#datos .encabezado th {
+  background-color: #af4c96;
+  color: white;
+  padding: 10px;
+}
+
+#datos td {
+  border: 1px solid #dddddd;
+  padding: 10px;
+}
+
+#datos tr.fila1 { background-color: #f2f2f2; } 
+#datos tr.fila2 { background-color: #fce4ec; } 
+#datos tr.fila3 { background-color: #ede7f6; } 
+
+/* Imágenes */
+.contenedor-imagenes {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.contenedor-imagenes img {
+  width: 350px;
+  height: auto;
+  border-radius: 10px;
+}

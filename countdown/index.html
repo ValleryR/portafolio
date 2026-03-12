@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Countdown</title>
+
+    <!-- CSS GLOBAL -->
+    <link rel="stylesheet" href="../css/estilos.css">
+
+    <!-- CSS PROPIO -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Countdown</h1>
+</header>
+
+<nav>
+    <a href="../index.html">Inicio</a>
+    <a href="../about.html">About</a>
+    <a href="../P2_PPI/index.html">Práctica 2</a>
+    <a href="../P3_PPI/index.html">Práctica 3</a>
+    <a href="../P4_PPI/index.html">Práctica 4</a>
+    <a href="../P5_PPI/index.html">Práctica 5</a>
+    <a href="../P6_PPI/index.html">Práctica 6</a>
+    <a href="../countdown/index.html">Countdown</a>
+</nav>
+
+<!-- CONTENIDO -->
+<div class="countdown-wrapper">
+    <div class="container">
+        <h1>Cuenta Regresiva</h1>
+
+        <div class="input-section">
+            <input type="datetime-local" id="fecha">
+            <button id="iniciar" disabled>Iniciar</button>
+        </div>
+
+        <div class="contador">
+            <div class="card">
+                <span id="dias">00</span>
+                <p>Días</p>
+            </div>
+            <div class="card">
+                <span id="horas">00</span>
+                <p>Horas</p>
+            </div>
+            <div class="card">
+                <span id="minutos">00</span>
+                <p>Minutos</p>
+            </div>
+            <div class="card">
+                <span id="segundos">00</span>
+                <p>Segundos</p>
+            </div>
+        </div>
+
+        <h2 id="mensaje"></h2>
+    </div>
+</div>
+
+<footer>
+    © 2026 - Proyecto PPI
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

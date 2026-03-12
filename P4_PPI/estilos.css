@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #fdfbff, #f3f6ff);
+    margin: 0;
+    padding: 40px;
+}
+
+/* CONTENEDOR GRID SOLO PARA EJERCICIOS */
+.layout-p4 {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+}
+
+/* Colocación específica */
+.ejercicio1 {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.ejercicio2 {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.ejercicio3 {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+}
+
+/* Tarjetas */
+.layout-p4 > div {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.layout-p4 > div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    color: #444;
+}
+
+/* Inputs */
+input[type="number"],
+input[type="text"],
+input[type="email"],
+input[type="date"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+input:focus {
+    border: 1px solid #c5b3ff;
+}
+
+input[type="color"] {
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: #c5b3ff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #a88cff;
+    transform: scale(1.03);
+}
+
+/* Bordes pastel */
+.ejercicio1 { border-top: 8px solid #a5d8ff; }
+.ejercicio2 { border-top: 8px solid #ffd6a5; }
+.ejercicio3 { border-top: 8px solid #caffbf; }
+
+p {
+    margin-top: 15px;
+    color: #555;
+}
+
+@media (max-width: 900px) {
+    .layout-p4 {
+        grid-template-columns: 1fr;
+    }
+
+    .ejercicio3 {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}

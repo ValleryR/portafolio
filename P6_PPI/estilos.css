@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #333333;
+  color: #eaeaea;
+  text-align: center;
+}
+
+/* HEADER Y MENU */
+header {
+  padding: 20px 0 10px 0;
+}
+
+.practica-title {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.menu {
+  background-color: #222;
+  padding: 15px 0;
+}
+
+.menu a {
+  color: #eaeaea;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 14px;
+}
+
+.menu a:hover {
+  color: #ffffff;
+}
+
+/* CRUCES */
+.cruces {
+  height: 150px;
+  background: repeating-linear-gradient(
+    to right,
+    #ffffff,
+    #ffffff 90px,
+    #3e3e41 90px,
+    #171718 180px
+  );
+  margin-bottom: 60px;
+}
+
+/* TITULO PRINCIPAL */
+h1:not(.practica-title) {
+  font-size: 48px;
+  margin: 70px 0 20px 0;
+  letter-spacing: 6px;
+  font-weight: 300;
+}
+
+h1:not(.practica-title)::after {
+  content: "";
+  display: block;
+  width: 200px;
+  height: 3px;
+  background-color: #ffffff;
+  margin: 20px auto 0 auto;
+}
+
+.title-main {
+  display: block;
+  font-weight: 800;
+}
+
+.title-sub {
+  display: block;
+  margin-top: 10px;
+  font-size: 28px;
+  font-weight: 300;
+}
+
+/* SECCIONES */
+section {
+  background-color: #f2f2f2;
+  color: #111111;
+  width: 70%;
+  max-width: 900px;
+  margin: 70px auto;
+  padding: 40px;
+}
+
+/* MULTIMEDIA */
+audio,
+video,
+iframe {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+}
+
+/* X */
+.x-widget {
+  width: 700px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  text-align: left;
+}
+
+.x-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.x-avatar {
+  width: 50px;
+  height: 50px;
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+.x-post {
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+.x-date {
+  font-size: 12px;
+  color: #777;
+  margin-top: 5px;
+}
+
+.x-footer {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.x-footer a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #000;
+}
+
+/* FACEBOOK */
+.facebook-container {
+  width: 700px;
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  background-color: #222;
+}

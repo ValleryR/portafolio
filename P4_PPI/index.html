@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+
+    <script src="./index.js"></script>
+    <title>Práctica 4</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Práctica 4</h1>
+</header>
+
+<nav>
+    <a href="../index.html">Inicio</a>
+    <a href="../about.html">About</a>
+    <a href="../P2_PPI/index.html">Práctica 2</a>
+    <a href="../P3_PPI/index.html">Práctica 3</a>
+    <a href="../P4_PPI/index.html">Práctica 4</a>
+    <a href="../P5_PPI/index.html">Práctica 5</a>
+    <a href="../P6_PPI/index.html">Práctica 6</a>
+    <a href="../countdown/index.html">Countdown</a>
+</nav>
+
+<!-- CONTENEDOR SOLO PARA LOS EJERCICIOS -->
+<div>
+
+    <div class="ejercicio1">
+        <h2>Calificaciones:</h2>
+        <form id="form-calif">
+            <label for="calif">Calificación:</label>
+            <input type="number" id="grade" required>
+            <button type="button" onclick="calif()">Calcular</button>
+        </form>
+        <p id="resultado1"></p>
+    </div>
+
+    <div class="ejercicio2">
+        <h2>Factorial</h2>
+        <form id="factorial">
+            <label for="number">Número:</label>
+            <input type="number" id="numero" required>
+            <button type="button" onclick="obtenerNumero()">Calcular</button>
+        </form>
+        <p id="resultado2"></p>
+    </div>
+
+    <div class="ejercicio3">
+        <h2>Formulario</h2>
+        <form id="info">
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" required><br>
+
+            <label for="email">Correo:</label>
+            <input type="email" id="email" required><br>
+
+            <label for="age">Edad:</label>
+            <input type="number" id="age" required><br>
+
+            <label>Género:</label>
+            <input type="radio" name="gender" value="Masculino" required> Masculino
+            <input type="radio" name="gender" value="Femenino" required> Femenino<br>
+
+            <label for="dob">Fecha de Nacimiento:</label>
+            <input type="date" id="dob" required><br>
+
+            <label for="color">Color Favorito:</label>
+            <input type="color" id="color" required><br>
+
+            <button type="button" onclick="send()">Enviar</button>
+            <p id="resultado3"></p>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 - Vallery Rojas
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Práctica 5 - Formulario con Tabla</title>
+
+    <!-- CSS GLOBAL -->
+    <link rel="stylesheet" href="../css/estilos.css">
+
+    <!-- CSS LOCAL -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Práctica 5 - Formulario con Tabla</h1>
+</header>
+
+<nav>
+    <a href="../index.html">Inicio</a>
+    <a href="../about.html">About</a>
+    <a href="../P2_PPI/index.html">Práctica 2</a>
+    <a href="../P3_PPI/index.html">Práctica 3</a>
+    <a href="../P4_PPI/index.html">Práctica 4</a>
+    <a href="../P5_PPI/index.html">Práctica 5</a>
+    <a href="../P6_PPI/index.html">Práctica 6</a>
+    <a href="../countdown/index.html">Countdown</a>
+</nav>
+
+<div class="form-container">
+
+    <form>
+
+        <h2>Registro de Usuario</h2>
+
+        <table>
+
+            <tr>
+                <td><label for="nombre">Nombre:</label></td>
+                <td><input type="text" id="nombre" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="correo">Correo:</label></td>
+                <td><input type="email" id="correo" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="password">Contraseña:</label></td>
+                <td><input type="password" id="password" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="edad">Edad:</label></td>
+                <td><input type="number" id="edad"></td>
+            </tr>
+
+            <tr>
+                <td><label>Género:</label></td>
+                <td>
+                    <input type="radio" name="genero"> Masculino
+                    <input type="radio" name="genero"> Femenino
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="pais">País:</label></td>
+                <td>
+                    <select id="pais">
+                        <option>México</option>
+                        <option>Colombia</option>
+                        <option>Argentina</option>
+                        <option>España</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="comentarios">Comentarios:</label></td>
+                <td><textarea id="comentarios" rows="3"></textarea></td>
+            </tr>
+
+            <tr>
+                <td colspan="2" class="botones">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Limpiar">
+                </td>
+            </tr>
+
+        </table>
+
+    </form>
+
+</div>
+
+<footer>
+    © 2026 - Proyecto PPI
+</footer>
+
+</body>
+</html>

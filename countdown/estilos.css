@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe6f2, #f9d6ff);
+}
+
+/* CONTENEDOR CENTRAL */
+.countdown-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.container {
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    margin-bottom: 30px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #f8bbd0;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 10px;
+    font-size: 16px;
+    background-color: #f48fb1;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:disabled {
+    background-color: #e1bee7;
+    cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+    background-color: #ec407a;
+}
+
+.contador {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    width: 100px;
+}
+
+.card span {
+    font-size: 40px;
+    font-weight: bold;
+    color: #d81b60;
+}
+
+.card p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #880e4f;
+}
+
+.poco-tiempo span {
+    color: red;
+}
+
+#mensaje {
+    margin-top: 20px;
+    color: #c2185b;
+}
